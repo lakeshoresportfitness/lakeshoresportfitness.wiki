@@ -1,6 +1,6 @@
 _**The success of lifelong learning and the natural curiosity and happiness are achieved by providing children with quality preschool experiences. By selecting the most appropriate Lincoln Park Preschool, your child would enjoy benefits that will be felt throughout their academic life.**_
 
-<img width="1200" height="630" alt="Make-the-Most-of-School-Days-Off-with-School-Days-Out-Camp" src="https://github.com/user-attachments/assets/a463ad74-5fea-48c1-92fa-f48cf846e8e8" />
+<img width="900" height="472" alt="Make-the-Most-of-School-Days-Off-with-School-Days-Out-Camp" src="https://github.com/user-attachments/assets/27bea072-e4f9-45c9-bb64-c9b3011166a8" />
 
 The selection of a preschool determines the future of your child. The education of early childhood forms the basis of a lifetime learning. In Lincoln Park, parents have numerous choices, yet the opportunity to find a program that could combine education, play, and self-development is the most important thing.
 
