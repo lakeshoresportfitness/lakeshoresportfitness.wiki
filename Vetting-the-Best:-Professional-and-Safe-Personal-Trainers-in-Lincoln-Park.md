@@ -1,6 +1,6 @@
 _**The best way to safely and quickly reach your health goals is by hiring a personal trainer for Lincoln Park, Chicago, personal training. A trainer will create a workout plan designed just for you, teach you to perform the exercises correctly to prevent injuries, and provide all the motivation you need to never give up.**_
 
-<img width="1536" height="806" alt="imgi_90_The-Ups-and-Downs-of-Exercising-with-a-Workout-Buddy-768x403-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/424e33aa-9fe4-4a60-8d4c-72408d9cdb34" />
+<img width="1000" height="524" alt="imgi_90_The-Ups-and-Downs-of-Exercising-with-a-Workout-Buddy-768x403-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/44f47d01-acf5-4445-a06c-cd7c790d6f97" />
 
 If you live in Lincoln Park, Chicago, and are looking to get stronger, lose weight, or just feel a lot better, hiring a personal trainer is one of the best choices you can make. A trainer is a health expert who works only with you to help you reach your body goals faster and safer than you could alone.
 
