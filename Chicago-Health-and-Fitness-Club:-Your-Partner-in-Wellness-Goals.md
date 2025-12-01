@@ -4,7 +4,7 @@ _**The right health club turns the fitness to the nightmare to a life-long routi
 
 Exercising in an urban center is a commitment and one needs to be in the right setting. With work schedules, family matters, and other societal requirements, exercising usually comes last in the priority list. However, exercise is essential in stress management, normal weight, and prevention of conditions that cause poor living conditions.
 
-There are many thousand fitness centers available in Chicago, yet not all gyms offer similar experience and outcomes. The box store fitness centers where you go, grab a workout, and use crammed equipment and none of it personalized is a waste of time and money in a gym. A good **_[Chicago Health Club](https://lakeshoresf.com/illinois-center/club-info/facilities/)**_ will make you feel that you are achieving what you want to achieve because of the right equipment, educated personnel, and the supportive environment that will keep you going.
+There are many thousand fitness centers available in Chicago, yet not all gyms offer similar experience and outcomes. The box store fitness centers where you go, grab a workout, and use crammed equipment and none of it personalized is a waste of time and money in a gym. A good _**[Chicago Health Club](https://lakeshoresf.com/illinois-center/club-info/facilities/)**_ will make you feel that you are achieving what you want to achieve because of the right equipment, educated personnel, and the supportive environment that will keep you going.
 
 **Facilities That Make a Difference**
 
