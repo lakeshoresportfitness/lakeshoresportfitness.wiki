@@ -18,6 +18,6 @@ People in the area really want to have fun and stay active in a way that fits th
 
 The indoor pickleball in Lincoln Park is getting really popular fast. This is because people can easily play pickleball, they like the community of people who play indoor pickleball, and indoor pickleball is good for their health. Indoor pickleball has all these things going for it at the same time. More and more people want to find fun ways to get exercise and meet people. Indoor pickleball is a way to do this. There are more places to play indoor pickleball and more programs to help people learn indoor pickleball. So the trend of pickleball is not going to slow down anytime soon.
 
-Call to Action
+**Call to Action**
 
 If you are looking to try something, this is a good time to start. You can look for courts in your area and sign up for classes that are for people who are just starting out. You can also join a league. When you play pickleball at Lincoln Park, you will see why indoor pickleball at Lincoln Park is a great sport for people who want to get exercise and have a good time. Indoor pickleball at Lincoln Park is really fun. It is a good way to get fit.
