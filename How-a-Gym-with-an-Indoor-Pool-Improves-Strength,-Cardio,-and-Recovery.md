@@ -30,6 +30,6 @@ Combining weightlifting with swimming gives you a rounded workout routine. You g
 
 To be successful at working out, you need to mix things up, be consistent and recover properly. When your gym has all three, you will get results and have more fun. Gyms that have both weight machines and a pool give you an advantage and help you stay healthy and fit. A gym with a pool lets you work out harder, recover smarter and stick to your fitness goals.
 
-Call to Action
+**Call to Action**
 
 Ready to take your workouts to the next level? Join a gym that has both weightlifting and swimming. See how combining swimming with your workouts can help you build strength, stay healthy and recover faster.
