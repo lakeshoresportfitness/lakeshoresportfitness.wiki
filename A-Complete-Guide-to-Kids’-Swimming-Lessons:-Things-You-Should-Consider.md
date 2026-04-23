@@ -1,4 +1,4 @@
-
+<img width="1000" height="632" alt="LSF-Lincoln-Park-Preschool-Peewee-Swim-Lessons-768x486-Picsart-AiImageEnhancer-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/86befdbf-184d-4d48-ac19-11997917b455" />
 
 Learning a life skill like swimming should be a priority for every family. And childhood is the best time to learn this skill. Apart from being a healthy choice, swimming is always a fun and enjoyable activity to keep your kids active.
 
