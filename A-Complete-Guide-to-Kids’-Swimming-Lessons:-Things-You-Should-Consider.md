@@ -1,4 +1,4 @@
-<img width="3072" height="1944" alt="LSF-Lincoln-Park-Preschool-Peewee-Swim-Lessons-768x486-Picsart-AiImageEnhancer-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/d692e035-f698-4de8-b829-55cbc657c957" />
+
 
 Learning a life skill like swimming should be a priority for every family. And childhood is the best time to learn this skill. Apart from being a healthy choice, swimming is always a fun and enjoyable activity to keep your kids active.
 
@@ -12,7 +12,7 @@ With all the safety measures and layers of protection, children can start the le
 
 **Importance of Swimming Lessons**
 
-Studies found that water survival skills can help to reduce drowning risk for children between the ages of 1 and 4. Classes includes both parents and their children are a good way to introduce good water safety habits. In case your child seems ready, it is always a good idea to start the lesson immediately. _**[Call Now](tel:+17733486377)**_ to secure a spot for your little one.
+Studies found that water survival skills can help to reduce drowning risk for children between the ages of 1 and 4. Classes includes both parents and their children are a good way to introduce good water safety habits. In case your child seems ready, it is always a good idea to start the lesson immediately. _**Call Now**_(tel:+17733486377) to secure a spot for your little one.
 
 By the age of 4, most children are ready for swim lessons, and they can learn basic water survival skills, including floating, treading water, and getting to the exit point. In addition, by the ages of 5 and 6, most children can master swimming.
 
