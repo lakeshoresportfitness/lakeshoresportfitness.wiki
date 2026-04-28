@@ -1,4 +1,4 @@
-<img width="1000" height="666" alt="imgi_15_LSF-PT360-Personal-Training-2048x13656" src="https://github.com/user-attachments/assets/c40b4cee-15dc-4e86-8ff9-2b948b69e4cc" />
+<img width="700" height="466" alt="imgi_15_LSF-PT360-Personal-Training-2048x13656" src="https://github.com/user-attachments/assets/fc77759c-555b-48ba-a386-b0be7960bff2" />
 
 Once you hire a _**[Personal Trainer in Lincoln Park](https://lakeshoresf.com/lincoln-park/fitness/pt360-personal-training/)**_, there is no looking back! Personal trainers can transform lives. Whether you are completely new to the gym or stuck in a rut! Working with a personal trainer can help you develop a smarter, consistent, and lasting result.
 
