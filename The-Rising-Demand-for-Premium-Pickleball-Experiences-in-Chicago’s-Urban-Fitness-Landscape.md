@@ -148,7 +148,7 @@ Important considerations include:
 * Accessibility and location convenience
 * Community atmosphere and programming options
 
-A well-managed facility ensures that players receive both a high-quality sporting experience and a welcoming environment. _**[Call Now](tel:+17733486377)**_ to find out about our flexible membership plans.
+A well-managed facility ensures that players receive both a high-quality sporting experience and a welcoming environment. _**[Call Now]**_(+17733486377) to find out about our flexible membership plans.
 
 **Conclusion: Elevating Recreation Through Modern Pickleball Facilities**
 
