@@ -64,7 +64,7 @@ Beginner-focused sessions typically emphasize:
 
 The objective is not performance, but progression. Participants are guided step-by-step, ensuring they build confidence while developing proper technique.
 
-At Lakeshore Sport & Fitness, beginner classes are structured to eliminate pressure and encourage consistency. This approach significantly improves long-term engagement and results. _**[Call Now](tel:+17733486377)**_ to sign up for our upcoming absolute beginner workshop.
+At Lakeshore Sport & Fitness, beginner classes are structured to eliminate pressure and encourage consistency. This approach significantly improves long-term engagement and results. _**Call Now**_(+17733486377) to sign up for our upcoming absolute beginner workshop.
 
 **Corporate Wellness and the Role of Yoga**
 
