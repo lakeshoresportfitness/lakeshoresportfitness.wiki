@@ -1,6 +1,6 @@
 _**This article explores the rapid growth of pickleball in urban fitness culture, focusing on the increasing demand for Pickleball Courts Chicago and Indoor Pickleball Courts in Chicago. It highlights how high-quality facilities enhance gameplay, support year-round access, and foster community engagement. The content also emphasizes the role of Lakeshore Sport & Fitness in providing premium, professionally maintained pickleball environments for players of all skill levels.**_
 
-<img width="1639" height="1049" alt="imgi_251_628793106_1456044799864234_6004424514890099590_n" src="https://github.com/user-attachments/assets/961f48c7-bdde-4e2a-ab0d-1464b8db2973" />
+<img width="800" height="512" alt="imgi_251_628793106_1456044799864234_6004424514890099590_n" src="https://github.com/user-attachments/assets/52ad81dc-c0a2-461f-bb4a-c2b7fab057f2" />
 
 Pickleball has rapidly evolved from a niche recreational activity into one of the fastest-growing sports in the United States. Its appeal spans all age groups, fitness levels, and athletic backgrounds, making it a highly accessible and socially engaging form of exercise. In major cities, especially those with dense urban populations, the demand for high-quality playing facilities continues to grow.
 
