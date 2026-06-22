@@ -1,4 +1,4 @@
-<img width="1448" height="1086" alt="PIckleball-Scramble-Play-2025-a" src="https://github.com/user-attachments/assets/082ec425-39c2-4cbf-a276-b89d36b90e6e" />
+<img width="800" height="600" alt="PIckleball-Scramble-Play-2025-a" src="https://github.com/user-attachments/assets/f517091b-4fe0-41ea-aafe-d211deddd954" />
 
 Pickleball has become really popular in Chicago. People of all ages are playing the sport in Chicago. From people who work and have families to older people who are retired, everyone is playing pickleball. It is easy to learn. It is a lot of fun. You can meet people and get some exercise when you play pickleball.
 
