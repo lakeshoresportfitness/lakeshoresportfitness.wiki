@@ -1,4 +1,4 @@
-<img width="800" height="408" alt="imgi_4_swim-instruction-6-3-18d" src="https://github.com/user-attachments/assets/a26c96bd-b68b-4646-a3d4-74180f7245fa" />
+<img width="500" height="255" alt="imgi_4_swim-instruction-6-3-18d" src="https://github.com/user-attachments/assets/f19a1626-650d-4142-97ce-a33564616718" />
 
 Swimming is more than something fun to do. It is something that can really help children in many ways. Parents who enroll their _**[Children's Swim Lessons Chicago](https://lakeshoresf.com/illinois-center/kids/swimming/)**_ programs are giving their children a chance to feel good about themselves, stay active and learn how to be safe in the water. Whether your child is just starting out or wants to get better at swimming, swim lessons can have a good effect that lasts.
 
