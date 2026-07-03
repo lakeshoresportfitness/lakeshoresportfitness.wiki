@@ -36,4 +36,4 @@ Swim lessons are not just about learning how to swim. They also help children st
 
 **Call to Action**
 
-Ready to help your child feel good about themselves and learn how to be safe in the water? Sign them up for a trusted swim program today. See how professional swim instruction can make a big difference in their life and overall well-being. _**[Contact](mailto:mailto:memberservices@lakeshoreSF.com)**_ our registration department today to give your child the gift of water safety and lifetime fitness!
+Ready to help your child feel good about themselves and learn how to be safe in the water? Sign them up for a trusted swim program today. See how professional swim instruction can make a big difference in their life and overall well-being. _**[Contact](mailto:memberservices@lakeshoreSF.com)**_ our registration department today to give your child the gift of water safety and lifetime fitness!
