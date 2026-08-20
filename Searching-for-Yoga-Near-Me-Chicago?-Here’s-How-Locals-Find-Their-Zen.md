@@ -25,7 +25,7 @@ Chicago’s yoga culture is known for welcoming beginners. You’ll often find i
 
 Here’s a quick comparison of what different types of yoga studio in Chicago offer:
 
-https://c10.patreonusercontent.com/4/patreon-media/p/post/167188430/1be636e3d75a4f4fa09b8c2c367ac0dc/eyJhIjoxLCJ3Ijo4MjB9/1.png?token-hash=XNyWAcj_POnsC-OCccwAZWcYkBXEy6WTevwfgQKlPw4%3D&token-time=1788480000
+<img width="820" height="330" alt="Screenshot 2026-08-20 155945 (1)" src="https://github.com/user-attachments/assets/cba30a31-5617-47ec-9abb-93e44b165eb6" />
 
 When you search “Yoga Near Me Chicago,” try filtering by neighborhood, teacher, or class style. Google reviews often highlight the unique culture or community of each spot.
 
