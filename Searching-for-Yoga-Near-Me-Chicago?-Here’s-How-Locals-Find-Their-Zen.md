@@ -1,6 +1,6 @@
 _**Searching for yoga near me Chicago opens up a world of options. From boutique studios to community classes, there’s something for every skill level, budget, and schedule. Local culture, welcoming teachers, and a focus on both fitness and mindfulness keep Chicago’s yoga scene thriving year-round.**_
 
-<img width="1254" height="984" alt="Outdoor yoga class with city view" src="https://github.com/user-attachments/assets/e3dd8ebe-2c1d-465a-aa4b-132a5df8ab26" />
+<img width="700" height="549" alt="Outdoor yoga class with city view" src="https://github.com/user-attachments/assets/dd315d1b-c091-4571-97d5-737babcf80d2" />
 
 Have you ever typed “**[Yoga Near Me Chicago](https://lakeshoresf.com/illinois-center/fitness/yoga/)**” into your phone and wondered which spot will actually help you find that perfect mix of peace, sweat, and community? You’re not alone. With over 200 studios and countless pop-up sessions, Chicago’s yoga scene is as vibrant as the city itself. But how do you choose the right yoga studio in Chicago for your needs? Let’s break it down with real insights, local stats, and practical tips.
 
@@ -25,7 +25,7 @@ Chicago’s yoga culture is known for welcoming beginners. You’ll often find i
 
 Here’s a quick comparison of what different types of yoga studio in Chicago offer:
 
-<img width="1045" height="421" alt="Screenshot 2026-08-20 155945" src="https://github.com/user-attachments/assets/6f528187-4508-452e-b24c-7a2091480976" />
+<img width="600" height="241" alt="Screenshot 2026-08-20 155945" src="https://github.com/user-attachments/assets/682f8f8b-4532-40a1-8bed-5273800f8968" />
 
 When you search “Yoga Near Me Chicago,” try filtering by neighborhood, teacher, or class style. Google reviews often highlight the unique culture or community of each spot.
 
