@@ -1,6 +1,6 @@
 _**Rooftop event spaces in Chicago offer stunning views, open-air vibes, and memorable backdrops for any occasion. With careful planning, the right venue can transform your event into an unforgettable skyline experience.**_
 
-<img width="1254" height="1254" alt="image789452" src="https://github.com/user-attachments/assets/c09d4fbf-d3e2-42e7-894b-cddd3d4d8bf2" />
+<img width="500" height="500" alt="image789452gjghj" src="https://github.com/user-attachments/assets/6737b056-425d-44ba-89b9-b5a4685c91bc" />
 
 Ever tried booking a venue for a birthday, team event, or wedding in Chicago, only to face cramped rooms, dull ballrooms, or zero views? You’re not alone. Chicago’s demand for unique venues is surging. Many hosts are turning to a **[Rooftop Event Space Chicago](https://lakeshoresf.com/illinois-center/social/ic-space-rental/)** style, trading windowless halls for skyline sunsets and fresh air above the city buzz. But how do you choose the right rooftop event space for rent and avoid common planning pitfalls?
 
