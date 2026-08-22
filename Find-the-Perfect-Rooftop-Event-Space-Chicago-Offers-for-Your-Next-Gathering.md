@@ -55,7 +55,7 @@ Events hosted in a rooftop event space Chicago style tend to be more dynamic, wi
 
 Below is a quick comparison of average costs based on 2024 Chicago venue data:
 
-<img width="1216" height="313" alt="Screenshot 2026-08-22 105325" src="https://github.com/user-attachments/assets/99270e0a-b903-4ffc-868d-bb39ab5aeee1" />
+<img width="1000" height="257" alt="Screenshot 2026-08-22 105325" src="https://github.com/user-attachments/assets/8b62c7dc-03c8-46c4-9ac1-33905eefbf95" />
 
 Rooftop venues can be cost-effective, especially when factoring in the built-in ambiance and unique experience, often reducing the need for elaborate decor. **Call Now**(+1 773-348-6377) to speak with our event coordinators for customized pricing and immediate rate quotes!
 
