@@ -1,4 +1,4 @@
-<img width="1424" height="1104" alt="imgi_3_slide-121" src="https://github.com/user-attachments/assets/930a81e9-b254-40fe-8803-710e98ed6149" />
+<img width="700" height="542" alt="imgi_3_slide-121" src="https://github.com/user-attachments/assets/8bf12a6c-6760-4f67-b3f6-1579775b9683" />
 
 Finding the best gyms in Lincoln Park can greatly affect how often you exercise and how much you enjoy your workouts. Many gyms offer strength training, cardio machines, group classes, personal training and special programs. Choosing the gym is more than just looking at membership costs.
 
