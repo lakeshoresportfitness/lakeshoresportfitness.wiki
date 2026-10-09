@@ -8,7 +8,7 @@ Let’s dive (pun intended) into what makes Lakeview such a hotbed for fitness. 
 
 **What Sets Lakeview Gyms Apart?**
 
-Lakeview’s vibrant community expects more from its fitness centers. The best [Gyms in Lakeview Chicago](https://lakeshoresf.com/) provide a variety of amenities: group classes, personal training, state-of-the-art equipment, and of course, swimming pools. But not every gym fits every lifestyle or need.
+Lakeview’s vibrant community expects more from its fitness centers. The best **[Gyms in Lakeview Chicago](https://lakeshoresf.com/)** provide a variety of amenities: group classes, personal training, state-of-the-art equipment, and of course, swimming pools. But not every gym fits every lifestyle or need.
 
 Some folks crave early morning lap swimming, while others want aqua aerobics or a relaxing poolside space. And with work-from-home flexibility, gym hours and location are more important than ever. The local fitness scene adapts quickly, offering creative solutions like rooftop pools and hybrid memberships.
 
