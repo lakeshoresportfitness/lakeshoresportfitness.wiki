@@ -37,7 +37,7 @@ Early swim exposure isn’t about pushing infants into advanced techniques. It�
 
 Choosing between group lessons and private instruction can feel daunting. Here’s a comparison table to help Chicago families decide:
 
-<img width="1156" height="374" alt="Screenshot 2026-10-24 103209" src="https://github.com/user-attachments/assets/f013b51b-518a-4abc-a1bf-6c19f1d45c07" />
+<img width="900" height="291" alt="Screenshot 2026-10-24 103209" src="https://github.com/user-attachments/assets/74d0defe-7180-4f16-878b-d44582afc2ac" />
 
 Some parents opt for a hybrid approach: group classes for fun and socialization, supplemented with private sessions for skill mastery.
 
