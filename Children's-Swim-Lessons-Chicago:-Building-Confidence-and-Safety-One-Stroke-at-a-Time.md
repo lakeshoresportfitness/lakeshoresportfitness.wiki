@@ -1,6 +1,6 @@
 _**Children's swim lessons in Chicago provide life-saving skills, build confidence, and encourage lifelong enjoyment of water. Private infant swimming lessons offer tailored support for little ones, ensuring safety from the very start.**_
 
-<img width="1731" height="909" alt="Dive-Into-Wellness-Year-Round-Swimming-at-Lincoln-Park-Indoor-Pool" src="https://github.com/user-attachments/assets/cb482f6c-c407-4666-a4c6-d32ba5c43e21" />
+<img width="800" height="420" alt="Dive-Into-Wellness-Year-Round-Swimming-at-Lincoln-Park-Indoor-Pool" src="https://github.com/user-attachments/assets/bc3d92c0-11dd-40d4-8e1d-332a8bb74d61" />
 
 When Mia, a cautious five-year-old, first stepped onto the pool deck in Chicago, her tiny hands clutched her mother’s. Like many parents in the city, Mia’s mom wanted her daughter to feel safe and confident around water. The journey from those timid first splashes to joyful laps is one taken by thousands of children each year, thanks to **[Children's Swim Lessons Chicago](https://lakeshoresf.com/illinois-center/kids/swimming/)** and a growing demand for private infant swimming lessons Chicago. For local families, this isn’t just about learning strokes; it’s about ensuring lifelong safety and confidence.
 
