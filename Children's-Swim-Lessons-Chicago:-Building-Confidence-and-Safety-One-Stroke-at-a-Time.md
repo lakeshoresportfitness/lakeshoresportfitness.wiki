@@ -71,22 +71,22 @@ Chicago’s unique landscape means urban kids have access to beaches, park distr
 
 **Frequently Asked Questions**
 
-1. What age should my child start swim lessons in Chicago?
+**1. What age should my child start swim lessons in Chicago?**
 
 Most programs welcome children as young as six months, especially for parent-child or private infant swimming lessons. Early exposure builds comfort and prevents water phobia.
 
-2. Are private infant swimming lessons in Chicago safe?
+**2. Are private infant swimming lessons in Chicago safe?**
 
 Yes, provided you choose experienced, certified instructors. Lessons focus on gentle acclimatization, safety, and parent participation.
 
-3. How often should my child attend swim lessons?
+**3. How often should my child attend swim lessons?**
 
 Weekly lessons are typical, but more frequent sessions can accelerate progress. Consistency is crucial for skill retention.
 
-4. What qualifications should a children’s swim instructor have?
+**4. What qualifications should a children’s swim instructor have?**
 
 Look for instructors with certifications in water safety instruction and CPR. Experience with young children is equally essential.
 
-5. How long does it usually take for a child to learn to swim?
+**5. How long does it usually take for a child to learn to swim?**
 
 Every child learns at their own pace. Some develop basic skills within a few months, while others may take a year or more. Private lessons can often speed up progress.
