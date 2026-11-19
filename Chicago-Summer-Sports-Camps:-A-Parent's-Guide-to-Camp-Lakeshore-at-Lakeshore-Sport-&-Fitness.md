@@ -79,7 +79,7 @@ Specific weekly camp rates are published in the camp's rate sheet, so parents sh
 
 **Sports and Camps Beyond the Summer**
 
-For many families, a great summer camp week leads to a request for more. [Lakeshore Sport & Fitness](https://lakeshoresf.com/) offers several ways to keep children active through the school year.
+For many families, a great summer camp week leads to a request for more. **[Lakeshore Sport & Fitness](https://lakeshoresf.com/)** offers several ways to keep children active through the school year.
 
 The school days out camp runs from September through May on days when school is closed. Full-day hours are 9 a.m. to 3 p.m., with extended hours from 7:30 a.m. to 6 p.m., and the program includes a tennis camp over Winter Break.
 
