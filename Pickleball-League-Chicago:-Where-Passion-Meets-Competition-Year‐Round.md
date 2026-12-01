@@ -1,6 +1,6 @@
 _**Finding the right pickleball league Chicago has never been easier, thanks to a huge variety of options for all skill levels and year-round play. With the rise of the indoor pickleball league in Chicago, every season is pickleball season. Grab your paddle, join a league, and discover the city’s energetic pickleball community.**_
 
-<img width="1731" height="909" alt="Pickleball Action in a Bright Gym" src="https://github.com/user-attachments/assets/ef60ea7d-f8a6-4ec3-979a-05e19f616f59" />
+<img width="800" height="420" alt="Pickleball Action in a Bright Gym" src="https://github.com/user-attachments/assets/89deafe7-cee1-4401-9196-a2626b1e3a11" />
 
 Ever tried to squeeze in a pickleball game after work in Chicago, only to find the courts packed or the weather turning against you? The struggle is real. Chicago’s unpredictable winds and frequent rain can turn even the most well-planned pickleball night into a last-minute scramble. That’s exactly why finding a reliable **[Pickleball League Chicago](https://lakeshoresf.com/illinois-center/sport/pickleball/)** residents trust matters so much, especially for those seeking an indoor pickleball league in Chicago that keeps the action going all year.
 
