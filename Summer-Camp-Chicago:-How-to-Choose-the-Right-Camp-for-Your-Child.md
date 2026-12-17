@@ -1,6 +1,6 @@
 _**Summer camp gives children activity, friendships, independence, new experiences and routine, while giving parents peace of mind. Chicago families can choose traditional day camps, sports camps, specialty camps and field trip camps, ideally matched to a child's age and interests. Ask about hours, extended care, meals, ratios, safety, flexibility and fees before registering. Popular camps fill quickly, so start planning in winter, watch early bird deadlines and prepare paperwork early. A little preparation also helps children feel confident on their first day.**_
 
-<img width="1448" height="1086" alt="Splashy Summer Camp Fun" src="https://github.com/user-attachments/assets/0a6932a8-46eb-4281-8aac-04e607495b39" />
+<img width="800" height="600" alt="Splashy Summer Camp Fun" src="https://github.com/user-attachments/assets/a346d0ec-9846-4f5e-b609-caa817514429" />
 
 Every year, somewhere around the first snowfall, Chicago parents start thinking about summer. School will end, work schedules will not, and children will need somewhere safe, active and fun to spend their days. The choices can feel endless: sports camps, arts camps, field trip camps, half-day programs and full-day programs across the city. This article is designed to make the search for **[Summer Camp Chicago](https://lakeshoresf.com/lincoln-park/just-for-kids/camp/)** families will be happy with a little easier.
 
